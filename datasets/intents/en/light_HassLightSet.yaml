@@ -204,9 +204,8 @@ tests:
           rgb_color: [255, 0, 0]
     ignore_changes:
       light.bedroom_lamp:
-        attributes:
-          - xy_color
-          - hs_color
+        - xy_color
+        - hs_color
     # intent:
     #   name: HassLightSet
     #   slots:
@@ -235,9 +234,8 @@ tests:
           rgb_color: [255, 0, 0]
     ignore_changes:
       light.bedroom_lamp:
-        attributes:
-          - xy_color
-          - hs_color
+        - xy_color
+        - hs_color
     # intent:
     #   name: HassLightSet
     #   slots:

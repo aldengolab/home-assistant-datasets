@@ -31,6 +31,7 @@ entities:
     attributes:
       supported_color_modes:
         - brightness
+      color_mode: brightness
 
   - name: "Bedroom Switch"
     id: "switch.bedroom"
@@ -46,16 +47,28 @@ entities:
     id: "light.kitchen_countertop"
     area: "kitchen_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: "Kitchen ceiling"
     id: "light.kitchen_ceiling"
     area: "kitchen_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: "Kitchen cabinets"
     id: "light.kitchen_cabinets"
     area: "kitchen_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: "Ceiling Fan"
     id: "fan.ceiling"
@@ -105,16 +118,28 @@ entities:
     id: "light.living_room_lamp"
     area: "living_room_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: "Garage Light"
     id: "light.garage"
     area: "garage_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: Play Corner
     id: light.play_corner
     area: "living_room_id"
     state: "on"
+    attributes:
+      supported_color_modes:
+        - onoff
+      color_mode: onoff
 
   - name: "Thermostat"
     id: "climate.thermostat"
