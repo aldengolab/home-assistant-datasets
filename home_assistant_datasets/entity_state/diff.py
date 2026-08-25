@@ -7,6 +7,7 @@ from home_assistant_datasets.entity_state import EntityState, EntityStateFixture
 
 __all__ = [
     "EntityStateDiffFixture",
+    "get_unexpected_states",
 ]
 
 
